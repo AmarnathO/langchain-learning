@@ -8,7 +8,6 @@
     - Role  
     - Context
     - Instruction / Tasks 
-    -  Input 
     - Constrain 
     - output 
 
@@ -73,3 +72,7 @@ Hence we need prompt template to reuse the prompt with dofferent conetxt which w
 
 Important :  prompt template is majorly used to create simple web application where we want a simple user query to be resposnded with a model answer.
 
+**Chatprompt Template**
+- Good for chatbot / AI Assistnt or genAi App that needs to have conversastion of conversastion meneory this is the rioghty option.
+
+**FewShot Teamplate**
